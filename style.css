@@ -5,33 +5,35 @@
 }
 
 :root {
-  font-family: Inter, sans-serif;
+  font-family: "Libertinus Serif", serif, Courier;
   font-feature-settings: 'liga' 1, 'calt' 1; /* fix for Chrome */
 }
-@supports (font-variation-settings: normal) {
+/* @supports (font-variation-settings: normal) {
   :root { font-family: InterVariable, sans-serif; }
-}
+} */
 
 .nav-bar {
     display: flex;
     justify-content: space-around;
     padding: 0.7em;
-    color: #E2D0B6;
-    background-color: #993131;
+    color: #F7BFD1;
+    background-color: #2F2F2F; 
 }
 
 .center {
     display: flex;
     justify-content: center;
     background-color: #862b2b;
+        background-image: url(shop.jpg);
+
 }
 
 .content-container {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #E2D0B6;
-    height: 100vh;
+    background-color: #2F2F2F;
+    color: #FFFFFF;
     max-width: 600px;
     padding:5px;
 }
@@ -41,3 +43,24 @@
     color: rgb(232, 9, 9);
     margin: 0.2rem;
 } */
+
+.full-width-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.full-width-image > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
+}
+
+footer {
+    display:flex;
+    align-items: end;
+    min-height: 5vh;
+    padding: 2vh;
+    background-color: #2F2F2F;
+    color:#FFFFFF;
+}
